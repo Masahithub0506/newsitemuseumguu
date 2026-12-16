@@ -1,0 +1,61 @@
+backend:
+  name: github
+  repo: Masahithub0506/Museum.guu
+  branch: main
+
+media_folder: "docs/static"
+public_folder: "/static"
+
+collections:
+  - name: "hero"
+    label: "Главный баннер"
+    folder: "docs/content/hero"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Заголовок", name: "title", widget: "string"}
+      - {label: "Текст", name: "tagline", widget: "text"}
+      - {label: "Фон", name: "background", widget: "image"}
+
+  - name: "about"
+    label: "О нас"
+    folder: "docs/content/about"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Заголовок", name: "title", widget: "string"}
+      - {label: "Текст", name: "text", widget: "markdown"}
+
+  - name: "exhibits"
+    label: "Экспонаты"
+    folder: "docs/content/exhibits"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Название", name: "title", widget: "string"}
+      - {label: "Текст", name: "text", widget: "markdown"}
+      - {label: "Галерея", name: "images", widget: "list", field: {label: "Изображение", name: "image", widget: "image"}}
+
+  - name: "history"
+    label: "История ГУУ"
+    folder: "docs/content/history"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Заголовок", name: "title", widget: "string"}
+      - {label: "Текст", name: "text", widget: "markdown"}
+      - {label: "Фон", name: "background", widget: "image"}
+
+  - name: "contacts"
+    label: "Контакты"
+    folder: "docs/content/contacts"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Телефон", name: "phone", widget: "string"}
+      - {label: "Почта", name: "email", widget: "string"}
+      - {label: "Адрес", name: "address", widget: "string"}
+      - {label: "Telegram", name: "telegram", widget: "string"}
+      - {label: "Иконка Телеграм", name: "telegram_icon", widget: "image"}
+      - {label: "Иконка Почта", name: "email_icon", widget: "image"}
+      - {label: "Иконка Телефон", name: "phone_icon", widget: "image"}
