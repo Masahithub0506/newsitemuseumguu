@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Музей ГУУ</title>
+  <meta name="description" content="Музей истории и развития управления Государственного университета управления – одно из подразделений Университета, выполняющее учебные, методические и научно-исследовательские функции. Обеспечивает учебный, научный и воспитательный процесс.">
+  <meta name="keywords" content="музей, ГУУ, история, управление, университет, экспонаты">
+  <meta name="author" content="ГУУ">
+  <meta name="theme-color" content="#033067">
+  <meta property="og:title" content="Музей ГУУ">
+  <meta property="og:description" content="Музей истории и развития управления Государственного университета управления – одно из подразделений Университета, выполняющее учебные, методические и научно-исследовательские функции. Обеспечивает учебный, научный и воспитательный процесс.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" type="image/svg+xml" href="static/guu-icon.svg">
+  <link rel="preload" as="font" type="font/ttf" href="static/fonts/Lora_400Regular.ttf" crossorigin>
+  <link rel="preload" as="image" href="static/image/fon.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="static/style.css">
+  <script defer src="static/search-index.js"></script>
+  <script defer src="static/script.js"></script>
+</head>
+<body class="home">
+  <a href="#main" class="skip">Перейти к содержанию</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a href="#home" class="brand" aria-label="Музей ГУУ, на главную"><img class="guu-logo" src="static/image/guu-logo.png" alt="Государственный университет управления. Основан в 1919 году" width="296" height="148"></a>
+      <nav id="main-nav" aria-label="Основное меню">
+        <a href="#home" data-page="home" aria-current="location">Главная</a>
+        <a href="#exhibits" data-page="exhibits">Экспозиции</a>
+        <a href="#history" data-page="history">История ГУУ</a>
+        <a href="#contacts" data-page="contacts" class="visit-link"><svg class="icon pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></svg>Контакты</a>
+      </nav>
+      <div class="mast-tools">
+        <button class="iconbtn search-trigger js" type="button" aria-label="Поиск по сайту" aria-haspopup="dialog"><svg class="icon search" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg></button>
+        <button type="button" class="iconbtn nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню"><svg class="icon menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg class="icon close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" aria-labelledby="hero-title">
+      <div class="hero" aria-roledescription="Карусель" role="group" aria-label="Фотографии ГУУ">
+      <div class="scenes" aria-hidden="true">
+        <div class="scene first selected"><img src="static/image/fon.jpg" width="2560" height="1599" alt="" fetchpriority="high"></div>
+        <div class="scene second"><img data-src="static/image/historic.jpg" alt=""></div>
+        <div class="scene third"><img data-src="static/gallery/g3.jpg" alt=""></div>
+      </div>
+      <div class="wrap hero-content">
+        <div class="hero-copy">
+          <h1 id="hero-title">Музей ГУУ</h1>
+          <p class="lead">Музей истории и развития управления Государственного университета управления – одно из подразделений Университета, выполняющее учебные, методические и научно-исследовательские функции.<br>
+            Обеспечивает учебный, научный и воспитательный процесс.</p>
+          <div class="actions">
+            <a class="btn primary" href="#exhibits">Экспозиции</a>
+            <a class="gallery-link" href="#history"><svg class="icon book" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c-3-2-6-2.5-10-1.5v15c3.5-1 7-.5 10 1.5 3-2 6.5-2.5 10-1.5v-15C18 2.5 15 3 12 5Zm0 0v15"/></svg>История ГУУ</a>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="slider-controls js">
+            <button type="button" class="circle prev" aria-label="Предыдущий слайд"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button type="button" class="circle next" aria-label="Следующий слайд"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+            <span class="position" aria-hidden="true"><b>01</b><span class="track"></span><span>03</span></span>
+          </div>
+          <div aria-live="polite" aria-atomic="true" class="annotation">
+            <a href="#contacts"><span>Главный корпус ГУУ</span><i class="circle"><svg class="icon plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></i></a>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="wrap museum-intro">
+        <p class="intro-line">Основанный в 2003 году, музей ГУУ бережно сохраняет богатое наследие одного из старейших управленческих вузов России.</p>
+        <div class="paragraphs">
+          <p>За годы работы сформирована уникальная коллекция, насчитывающая более 500 экспонатов, которые были собраны совместными усилиями педагогов, сотрудников и студентов университета.</p>
+          <p>В коллекции музея есть: личные вещи рукооводителей, элементы интерьера, рабочие приспособления научной и студенчиской работы, большое количество техники, мантии выпускников, личные вещи ректоров, военные экспонаты, фотографии и различные награды. Все эти экспонаты отражают уникальную и наполненную событиями историю Государственного Университета Управления.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap exhibits" id="exhibits" aria-labelledby="exhibit-label">
+      <h2 id="exhibit-label">Экспозиции</h2>
+      <article class="exhibit alex" id="school" aria-labelledby="alex-title">
+        <div class="exhibit-head" id="alex-title">
+          <h3>Александровское коммерческое училище</h3>
+        </div>
+        <figure class="show-photos alex-gallery-container" data-carousel aria-label="Александровское коммерческое училище">
+          <a class="photo selected" href="static/ex/alex1.jpg" data-gallery="school" data-caption="Начало экспозиции об истории университета" aria-label="Открыть фото. Начало экспозиции об истории университета">
+            <div class="thumb"><img id="alex-img" src="static/ex/alex1.jpg" alt="Начало экспозиции об истории университета" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/alex2.jpg" data-gallery="school" data-caption="Сундук с книгами и учебными документами" aria-label="Открыть фото. Сундук с книгами и учебными документами">
+            <div class="thumb"><img src="static/ex/alex2.jpg" alt="Сундук с книгами и учебными документами" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/alex3.jpg" data-gallery="school" data-caption="Стол со счётами и пишущей машинкой" aria-label="Открыть фото. Стол со счётами и пишущей машинкой">
+            <div class="thumb"><img src="static/ex/alex3.jpg" alt="Стол со счётами и пишущей машинкой" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="alex-text" class="exhibit-copy paragraphs">
+            <p>Александровское коммерческое училище (1880–1917) является ключевым экспонатом, иллюстрирующим становление коммерческого и управленческого образования в России. Его создание стало ответом на острую потребность империи в квалифицированных кадрах для динамично развивающейся экономики. Училище предлагало новаторскую, глубоко практико-ориентированную программу, включающую бухгалтерию, коммерческое право, политэкономию и иностранные языки.</p>
+            <p>Оно стало одним из первых учреждений, систематически готовящих высококлассных специалистов для бизнеса. Деятельность училища значительно повысила престиж и уровень коммерческого образования, заложив фундамент для развития целой системы управленческого и экономического обучения. После революции училище трансформировалось, пройдя через ряд переименований и преобразований.</p>
+            <p>В конечном итоге, эти исторические корни привели к созданию современного Государственного университета управления (ГУУ). Таким образом, Александровское училище является непосредственной предшественницей одного из ведущих управленческих вузов России, символизируя эволюцию отечественной школы менеджмента.</p>
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Форма выпускника Александровского коммерческого училища: Фуражка и Шинель</span>
+              <span class="object-line"><span class="dash">-</span>Счеты из Александровского коммерческого училища</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <article class="exhibit sov" id="institute" aria-labelledby="sov-title">
+        <div class="exhibit-head" id="sov-title">
+          <h3>Первые шаги вуза (МПЭПИ-МПЭИ) 1919-1930</h3>
+        </div>
+        <figure class="show-photos sov-gallery-container" data-carousel aria-label="Первые шаги вуза (МПЭПИ-МПЭИ) 1919-1930">
+          <a class="photo selected" href="static/ex/sov1.jpg" data-gallery="institute" data-caption="Тетрадь и настольная скульптура" aria-label="Открыть фото. Тетрадь и настольная скульптура">
+            <div class="thumb"><img id="sov-img" src="static/ex/sov1.jpg" alt="Тетрадь и настольная скульптура" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/sov2.jpg" data-gallery="institute" data-caption="Бюст В. И. Ленина и памятные предметы" aria-label="Открыть фото. Бюст В. И. Ленина и памятные предметы">
+            <div class="thumb"><img src="static/ex/sov2.jpg" alt="Бюст В. И. Ленина и памятные предметы" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/sov3.jpg" data-gallery="institute" data-caption="Первые годы института" aria-label="Открыть фото. Первые годы института">
+            <div class="thumb"><img src="static/ex/sov3.jpg" alt="Первые годы института" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="sov-text" class="exhibit-copy paragraphs">
+            <p>Экспонат посвящён революционным преобразованиям в системе образования. После Октябрьской революции 1917 года начали создаваться новые учебные заведения практической направленности — техникумы. Преемником Александровского коммерческого училища в 1917 году стал Московский промышленно-экономический техникум (МПЭТ). С 30 апреля 1919 года начинается история университета: на базе МПЭТ учреждается высшее учебное заведение — Московский промышленно-экономический практический институт (в 1923 году из названия убрали слово «практический»).</p>
+            <p>Это изменение отражало стремление к более глубокому и системному образованию специалистов в области экономики и промышленности. Институт стал важным шагом на пути создания новой модели высшего образования, ориентированной на практику и социалистические идеалы. Данный экспонат демонстрирует материалы того времени, рассказывая об этапах становления учебного заведения.</p>
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Машинка пишущая "Ундервуд"</span>
+              <span class="object-line"><span class="dash">-</span>Подарок от студентов "Узел"</span>
+              <span class="object-line"><span class="dash">-</span>Пирит золотоносный</span>
+              <span class="object-line"><span class="dash">-</span>Маска сварочная</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <article class="exhibit voi" id="war" aria-labelledby="voi-title">
+        <div class="exhibit-head" id="voi-title">
+          <h3>Суровые годы войны и послевоенное восстановление 1941-1950</h3>
+        </div>
+        <figure class="show-photos voi-gallery-container" data-carousel aria-label="Суровые годы войны и послевоенное восстановление 1941-1950">
+          <a class="photo selected" href="static/ex/voi1.jpg" data-gallery="war" data-caption="Витрины раздела о военных годах" aria-label="Открыть фото. Витрины раздела о военных годах">
+            <div class="thumb"><img id="voi-img" src="static/ex/voi1.jpg" alt="Витрины раздела о военных годах" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/voi2.jpg" data-gallery="war" data-caption="Технические экспонаты и документы" aria-label="Открыть фото. Технические экспонаты и документы">
+            <div class="thumb"><img src="static/ex/voi2.jpg" alt="Технические экспонаты и документы" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/voi3.jpg" data-gallery="war" data-caption="Личные вещи и документы военных лет" aria-label="Открыть фото. Личные вещи и документы военных лет">
+            <div class="thumb"><img src="static/ex/voi3.jpg" alt="Личные вещи и документы военных лет" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="voi-text" class="exhibit-copy paragraphs">
+            <p>Экспонат посвящён Московскому инженерно-экономическому институту в годы Великой Отечественной войны — тяжёлому, но героическому периоду в его истории. С первых дней войны преподаватели, сотрудники и студенты встали на защиту Родины, многие ушли на фронт, проявляя мужество и самоотверженность. Экспозиция рассказывает о подвигах выпускников и сотрудников, чьи имена навсегда вошли в историю.</p>
+            <p>Представлены архивные документы, фотографии, награды. Особое внимание уделено героизму и человеческой стойкости, проявленным в самые тяжёлые годы. «Вахта памяти»— центральная часть выставки, символизирующая уважение и благодарность новым поколениям к подвигу предшественников. Несмотря на тяжёлые последствия войны, институт быстро возобновил учебный процесс и научную деятельность, активно участвуя в восстановлении народного хозяйства.</p>
+            <p>В это время началось расширение образовательных программ, с учётом новых задач, стоящих перед страной. Одним из ключевых событий стало появление первой управленческой кафедры, что ознаменовало начало подготовки специалистов в области управления производством и экономическими процессами. Это стало важным шагом к формированию современной системы управленческого образования.</p>
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Каска советская образца 1941 г</span>
+              <span class="object-line"><span class="dash">-</span>Книжка красноармейская на имя Кичакова АС и Назарова АИ</span>
+              <span class="object-line"><span class="dash">-</span>Форма офицерская образца 1943 г.: Шинель и Папаха</span>
+              <span class="object-line"><span class="dash">-</span>Газета "ПРАВДА" (1945 г)</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <article class="exhibit koz" id="kozlova" aria-labelledby="koz-title">
+        <div class="exhibit-head" id="koz-title">
+          <h3>Эпоха Олимпиады Козловой: Новые горизонты 1950-1960</h3>
+          <h3>Эпоха Олимпиады Козловой: Первый Управленческий 1970-1985</h3>
+        </div>
+        <figure class="show-photos koz-gallery-container" data-carousel aria-label="Эпоха Олимпиады Козловой: Новые горизонты 1950-1960">
+          <a class="photo selected" href="static/ex/koz1.jpg" data-gallery="kozlova" data-caption="Рабочий стол и академические мантии" aria-label="Открыть фото. Рабочий стол и академические мантии">
+            <div class="thumb"><img id="koz-img" src="static/ex/koz1.jpg" alt="Рабочий стол и академические мантии" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/koz2.jpg" data-gallery="kozlova" data-caption="Мантия и письменные принадлежности" aria-label="Открыть фото. Мантия и письменные принадлежности">
+            <div class="thumb"><img src="static/ex/koz2.jpg" alt="Мантия и письменные принадлежности" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/koz3.jpg" data-gallery="kozlova" data-caption="Техника в учебной аудитории" aria-label="Открыть фото. Техника в учебной аудитории">
+            <div class="thumb"><img src="static/ex/koz3.jpg" alt="Техника в учебной аудитории" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/koz4.jpg" data-gallery="kozlova" data-caption="Печатная и вычислительные машины" aria-label="Открыть фото. Печатная и вычислительные машины">
+            <div class="thumb"><img src="static/ex/koz4.jpg" alt="Печатная и вычислительные машины" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="koz-text" class="exhibit-copy paragraphs">
+            <p>Период руководства Олимпиады Васильевны Козловой стал поистине золотой эпохой в истории университета. Экспонат «Эпоха Олимпиады Васильевны Козловой» посвящён одному из самых ярких и значимых периодов в истории Государственного университета управления — времени, когда университетом руководила Олимпиада Васильевна Козлова.</p>
+            <p>Этот этап охватывает десятилетия интенсивного развития, становления научных школ, укрепления учебно-методической базы и роста авторитета ГУУ как ведущего вуза страны в области экономики и управления. В экспозиции отражены ключевые события и достижения той эпохи: открытие новых факультетов и кафедр, укрепление связей с промышленностью и государственными структурами, развитие международного сотрудничества.</p>
+            <p>Отдельное место в экспозиции занимает образ самой Олимпиады Васильевны — выдающегося организатора, учёного, педагога и женщины с твёрдым характером и высокой культурой. «Эпоха Олимпиады Васильевны Козловой» — это дань памяти и глубокого уважения к человеку, сыгравшему ключевую роль в истории ГУУ.</p>
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Мантия Козловой О.В.: Мантия и Шапочка</span>
+              <span class="object-line"><span class="dash">-</span>Диски с фотографиями (2 шт.) от коллектива ИВЦ Мосэнерго</span>
+              <span class="object-line"><span class="dash">-</span>Машинка печатная Козловой О.В.</span>
+              <span class="object-line"><span class="dash">-</span>Письменные принадлежности Козловой ОВ - перо и ручка</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <article class="exhibit por" id="porshnev" aria-labelledby="por-title">
+        <div class="exhibit-head" id="por-title">
+          <h3>Эпоха Анатолия Поршнева: академия в годы перемен 1986-1997</h3>
+        </div>
+        <figure class="show-photos por-gallery-container" data-carousel aria-label="Эпоха Анатолия Поршнева: академия в годы перемен 1986-1997">
+          <a class="photo selected" href="static/ex/por1.jpg" data-gallery="porshnev" data-caption="Кабинет руководителя академии" aria-label="Открыть фото. Кабинет руководителя академии">
+            <div class="thumb"><img id="por-img" src="static/ex/por1.jpg" alt="Кабинет руководителя академии" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/por2.jpg" data-gallery="porshnev" data-caption="Настольные часы и памятные подарки" aria-label="Открыть фото. Настольные часы и памятные подарки">
+            <div class="thumb"><img src="static/ex/por2.jpg" alt="Настольные часы и памятные подарки" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/por3.jpg" data-gallery="porshnev" data-caption="Компьютер и телефон на рабочем столе" aria-label="Открыть фото. Компьютер и телефон на рабочем столе">
+            <div class="thumb"><img src="static/ex/por3.jpg" alt="Компьютер и телефон на рабочем столе" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="por-text" class="exhibit-copy paragraphs">
+            <p>Этот раздел экспозиции посвящён переломному периоду в истории Государственного университета управления — времени руководства Анатолия Григорьевича Поршнева (1986–1997). Эти годы стали испытанием для всей системы высшего образования, но именно тогда ГУУ (тогда — ГАУ) не просто сохранил свои позиции, а совершил качественный рывок вперёд, став флагманом управленческого образования новой России.</p>
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Доклад об итогах 2004-2005 учебного года и основных направлениях развития университета в новом учебном году (2005 г.)</span>
+              <span class="object-line"><span class="dash">-</span>Телефон в виде поезда. Подарок ГУУ в честь 85-летия</span>
+              <span class="object-line"><span class="dash">-</span>Письмо Президента РФ к 80-летию ГУУ (1999 г.)</span>
+              <span class="object-line"><span class="dash">-</span>Распоряжение Президента РФ О поощрении коллектива ГУУ (с печатью канцелярии)</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <article class="exhibit un" id="university" aria-labelledby="un-title">
+        <div class="exhibit-head" id="un-title">
+          <h3>Университет на рубеже веков: новая глава в истории вуза 1998-2006</h3>
+          <h3>Университет в XXI веке: достижения настоящего</h3>
+          <h3>Университет в XXI веке: наше будущее</h3>
+        </div>
+        <figure class="show-photos un-gallery-container" data-carousel aria-label="Университет на рубеже веков: новая глава в истории вуза 1998-2006">
+          <a class="photo selected" href="static/ex/un1.jpg" data-gallery="university" data-caption="Университетские награды и мантия" aria-label="Открыть фото. Университетские награды и мантия">
+            <div class="thumb"><img id="un-img" src="static/ex/un1.jpg" alt="Университетские награды и мантия" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/un2.jpg" data-gallery="university" data-caption="Достижения ГУУ в XXI веке" aria-label="Открыть фото. Достижения ГУУ в XXI веке">
+            <div class="thumb"><img src="static/ex/un2.jpg" alt="Достижения ГУУ в XXI веке" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/ex/un3.jpg" data-gallery="university" data-caption="Университет на рубеже веков" aria-label="Открыть фото. Университет на рубеже веков">
+            <div class="thumb"><img src="static/ex/un3.jpg" alt="Университет на рубеже веков" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="un-text" class="exhibit-copy paragraphs">
+            <p>9 июля 1998 г. ГАУ им. Серго Орджоникидзе была преобразована в Государственный университет управления. В конце XX — начале XXI века институт прошёл глубокую трансформацию, расширил свои образовательные и научные возможности. В 1999 г. за большой вклад в развитие высшего образования и подготовку высококвалифицированных специалистов коллектив университета был награжден благодарностью Президента Росийской Федерации.</p>
+            <p>В 1999/2000 учебном году в ГУУ обучалось 15 тыс. студентов. В 2004 г. в ГУУ можно было получить подготовку по 22 специальностям. Будущих управленцев готовил внушительный преподавательский корпус - 1235 преподавателей. За 2001-2005 гг. в ГУУ были защищены 50 докторских и 120 кандидатских дисертаций. Подготовка аспирантов и докторантов шла на 60 кафедрах по 24 научным специальностям.</p>
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Знак почетный ОПУ МВД</span>
+              <span class="object-line"><span class="dash">-</span>Сертификат Международного агенства рекордов и достижений на имя ГУУ (2009 г.)</span>
+              <span class="object-line"><span class="dash">-</span>Диплом победителя в категории "Крупнейшее учреждение" (2011 г.)</span>
+              <span class="object-line"><span class="dash">-</span>Диплом "Звезда российского менеджмента 21 века" на имя Лялина А.М. (2004 г.)</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <article class="exhibit pod" id="gifts" aria-labelledby="pod-title">
+        <div class="exhibit-head" id="pod-title">
+          <h3>Подарки и сувениры ГУУ</h3>
+        </div>
+        <figure class="show-photos pod-gallery-container" data-carousel aria-label="Подарки и сувениры ГУУ">
+          <a class="photo selected" href="static/gallery/g1.jpg" data-gallery="gifts" data-caption="Вид на центральную витрину" aria-label="Открыть фото. Вид на центральную витрину">
+            <div class="thumb"><img id="pod-img" src="static/gallery/g1.jpg" alt="Вид на центральную витрину" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g2.jpg" data-gallery="gifts" data-caption="Историческая форма и документы" aria-label="Открыть фото. Историческая форма и документы">
+            <div class="thumb"><img src="static/gallery/g2.jpg" alt="Историческая форма и документы" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g3.jpg" data-gallery="gifts" data-caption="Зал с декоративными колоннами" aria-label="Открыть фото. Зал с декоративными колоннами">
+            <div class="thumb"><img src="static/gallery/g3.jpg" alt="Зал с декоративными колоннами" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g4.jpg" data-gallery="gifts" data-caption="Панорама исторического зала" aria-label="Открыть фото. Панорама исторического зала">
+            <div class="thumb"><img src="static/gallery/g4.jpg" alt="Панорама исторического зала" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g5.jpg" data-gallery="gifts" data-caption="Зелёный зал музея" aria-label="Открыть фото. Зелёный зал музея">
+            <div class="thumb"><img src="static/gallery/g5.jpg" alt="Зелёный зал музея" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g6.jpg" data-gallery="gifts" data-caption="Переход между залами" aria-label="Открыть фото. Переход между залами">
+            <div class="thumb"><img src="static/gallery/g6.jpg" alt="Переход между залами" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g7.jpg" data-gallery="gifts" data-caption="Витрина с памятными наградами" aria-label="Открыть фото. Витрина с памятными наградами">
+            <div class="thumb"><img src="static/gallery/g7.jpg" alt="Витрина с памятными наградами" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g8.jpg" data-gallery="gifts" data-caption="Вид на экспозиции XX века" aria-label="Открыть фото. Вид на экспозиции XX века">
+            <div class="thumb"><img src="static/gallery/g8.jpg" alt="Вид на экспозиции XX века" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g9.jpg" data-gallery="gifts" data-caption="Зал истории университета" aria-label="Открыть фото. Зал истории университета">
+            <div class="thumb"><img src="static/gallery/g9.jpg" alt="Зал истории университета" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <a class="photo" href="static/gallery/g10.jpg" data-gallery="gifts" data-caption="Раздел о современном ГУУ" aria-label="Открыть фото. Раздел о современном ГУУ">
+            <div class="thumb"><img src="static/gallery/g10.jpg" alt="Раздел о современном ГУУ" loading="lazy"><span class="expand-control"><svg class="icon expand" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></span></div>
+          </a>
+          <div class="album-tools js">
+            <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="frames" aria-hidden="true"></div>
+            <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+        </figure>
+        <div id="pod-text" class="exhibit-copy paragraphs">
+
+            <p class="inventory">
+              <span>В экспозиции находятся:</span>
+              <span class="object-line"><span class="dash">-</span>Мантия ректора ГУУ:Мантия, Воротничок и Шапка-конфедератка</span>
+              <span class="object-line"><span class="dash">-</span>Ваза керамическая гжель "Государственный университет управления"</span>
+              <span class="object-line"><span class="dash">-</span>Медаль металлическая золотого цвета в рамке с надписью "Федеральное агенство по образованию"</span>
+              <span class="object-line"><span class="dash">-</span>Статуэтка с гербом ГУУ подаренная к 90-летию вуза</span>
+              <span>А так же другие экспонаты</span>
+            </p>
+        </div>
+      </article>
+      <div class="button-wrap">
+        <a href="exhibits.html" target="_blank" rel="noopener" class="btn primary exhibits-button"><svg class="icon image" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m4 18 4-4 3 3 5-6 5 6"/></svg>Галерея »</a>
+      </div>
+    </section>
+    <section class="history" id="history" aria-labelledby="history-label">
+      <div class="history-start">
+        <div class="wrap">
+          <h2 id="history-label">История ГУУ</h2>
+          <div class="paragraphs">
+            <p>Основанный в 1919 году как Московский промышленно-экономический институт, ГУУ стал первым в России специализированным вузом по подготовке управленческих кадров. В советский период вуз (тогда МИУ им. Орджоникидзе) под руководством Олимпиады Козловой превратился в ведущий центр управленческого образования, внедрив компьютерные технологии обучения.</p>
+            <p>Переломные 1990-е годы под руководством Анатолия Поршнева ознаменовались преобразованием в Государственную академию управления и созданием первых в России программ МВА. В 2006 году вуз получил статус университета, сохранив лидерские позиции. Сегодня ГУУ - это 10+ факультетов, 15 000 студентов и современные образовательные стандарты.</p>
+            <p>Особую гордость составляют научные школы в области менеджмента и экономики, продолжающие традиции, заложенные десятилетия назад. Университет поддерживает партнерские отношения с ведущими российскими корпорациями и зарубежными вузами. За вековую историю ГУУ подготовил более 200 000 специалистов, многие из которых стали министрами, топ-менеджерами и успешными предпринимателями. Сохраняя богатое наследие, университет продолжает развиваться как центр инноваций в управленческом образовании.</p>
+          </div>
+        </div>
+      </div>
+      <div class="chronicle">
+        <nav class="chapters" aria-label="Главы истории">
+            <a href="#history1"><span>Истоки управленческого образования. XVIII век</span></a>
+            <a href="#history2"><span>Александровское коммерческое училище. 1885–1919 гг.</span></a>
+            <a href="#history3"><span>Рождение вуза. 1918–1957 гг.</span></a>
+            <a href="#history4"><span>МИЭИ до Великой Отечественной войны</span></a>
+            <a href="#history5"><span>МИЭИ в годы Великой Отечественной войны (боевые действия)</span></a>
+            <a href="#history6"><span>МИЭИ в годы Великой Отечественной войны (наука)</span></a>
+            <a href="#history7"><span>МИЭИ после войны. 1950–1970-е годы</span></a>
+            <a href="#history8"><span>Московский институт управления (МИУ)</span></a>
+            <a href="#history9"><span>Государственная академия управления (ГАУ)</span></a>
+            <a href="#history10"><span>Государственный университет управления (ГУУ)</span></a>
+            <a href="#history11"><span>Центр учебно-воспитательных программ (ЦУВП)</span></a>
+        </nav>
+        <label class="jump js">
+          <select aria-label="Перейти к главе">
+              <option value="history1">Истоки управленческого образования. XVIII век</option>
+              <option value="history2">Александровское коммерческое училище. 1885–1919 гг.</option>
+              <option value="history3">Рождение вуза. 1918–1957 гг.</option>
+              <option value="history4">МИЭИ до Великой Отечественной войны</option>
+              <option value="history5">МИЭИ в годы Великой Отечественной войны (боевые действия)</option>
+              <option value="history6">МИЭИ в годы Великой Отечественной войны (наука)</option>
+              <option value="history7">МИЭИ после войны. 1950–1970-е годы</option>
+              <option value="history8">Московский институт управления (МИУ)</option>
+              <option value="history9">Государственная академия управления (ГАУ)</option>
+              <option value="history10">Государственный университет управления (ГУУ)</option>
+              <option value="history11">Центр учебно-воспитательных программ (ЦУВП)</option>
+          </select><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </label>
+        <div class="articles">
+          <article id="history1" aria-label="Истоки управленческого образования. XVIII век">
+            <h3>Истоки управленческого образования. XVIII век</h3>
+            <div class="paragraphs">
+            <p>Классики экономической науки называли XVIII век «веком торговли». Новый уровень развития производительных сил и производственных отношений потребовал множество подготовленных и обученных специалистов разного характера, включая управленцев. Возникла объективная необходимость в управленческом образовании, сложились необходимые условия для его развития. В течение этого столетия число коммерческих школ в крупных государствах Европы увеличивается. Но эти школы отличались узкой направленностью на подготовку низшего торгового персонала, знакомого, лишь с бухгалтерией, счетоводством, ведением коммерческой переписки и т.п. О подготовке универсального специалиста на широкой общеобразовательной базе речи не велось. В эпоху просвещенного абсолютизма Екатерины II Великой были сделаны значительные шаги в развитии промышленности и коммерции.</p>
+            <p>В 1772 г., у нас трудами выдающегося екатерининского государственного деятеля И.И. Бецкого и представителя известнейшей династии промышленников П.А. Демидова появляется Коммерческое училище, которое располагалось в здании Воспитательного дома для бесприютных детей. Автором идеи профессиональной коммерческой школы был В.В. Крестинин, русский общественный деятель, историк, краевед, член-корреспондент Петербургской Академии наук. Именно на его разработки опирался И.И. Бецкой при составлении своего проекта. Училище готовило, говоря нынешним языком, «цивилизованных коммерсантов», т.е. специалистов для торговой и промышленной деятельности.</p>
+            <p>И мы с гордостью отмечаем, что Россия стала одним из основателей этой образовательной отрасли.</p>
+            </div>
+          </article>
+          <article id="history2" aria-label="Александровское коммерческое училище. 1885–1919 гг.">
+            <h3>Александровское коммерческое училище. 1885–1919 гг.</h3>
+            <div class="paragraphs">
+            <p>Историческим предшественником ГУУ стало Московское Александровское коммерческое училище, основанное 19 февраля 1880 г. по инициативе предпринимателя и банкира Н.А. Найденова.</p>
+            <p>Первым директором был назначен член-корреспондент Петербургской Академии наук, профессор А.В. Летников, выдающийся математик и специалист в области профессионального образования. Летников сказал: «У нас в России первые коммерческие училища возникли уже давно… Мало-помалу для них выработалась опытом особая форма, не имеющая себе подобной на Западе, но вполне соответствующая общим началам организации специальных училищ. Таким образом, в деле устройства коммерческого образования нам нет надобности жить чужим опытом, может быть вовсе для нас непригодным».</p>
+            <p>Училище стало одним из передовых учебных заведений. Оно обеспечивало глубокое и универсальное образование, располагая современными химическими и физическими кабинетами, товароведческой лабораторией, учебной конторой и библиотекой.</p>
+            <p>Все учебные программы были утверждены Министерством финансов 11 июля 1885 г., а форму для воспитанников лично утвердил император Александр III.</p>
+            <p>Выпускники училища становились не только успешными предпринимателями, но и занимали ключевые управленческие позиции: руководили фабриками, банками, фирмами, работали в государственных органах и преподавали.</p>
+            </div>
+          </article>
+          <article id="history3" aria-label="Рождение вуза. 1918–1957 гг.">
+            <h3>Рождение вуза. 1918–1957 гг.</h3>
+            <div class="paragraphs">
+            <p>После Октябрьской революции 1917 г. коммерческие учебные заведения были преобразованы в новые учреждения, часто называвшиеся «промышленно-экономическими практическими». Их задачей стала подготовка «организаторов социалистического производства».</p>
+            <p>Одним из первых стал Московский промышленно-экономический техникум (МПЭТ), созданный в 1918 г. Его первым директором был П.И. Шелков (1918–1924), а научным руководителем – С.П. Виноградов (1919–1923). Уже в апреле 1919 г. техникум был преобразован в Московский промышленно-экономический практический институт (МПЭПИ) – предшественник Государственного университета управления.</p>
+            <p>Институт участвовал в ключевых проектах индустриализации, таких как план ГОЭЛРО и строительство ДнепроГЭСа под руководством Г.М. Кржижановского. В 1923 г. из его названия было исключено слово «практический», и он стал Московским промышленно-экономическим институтом (МПЭИ).</p>
+            </div>
+          </article>
+          <article id="history4" aria-label="МИЭИ до Великой Отечественной войны">
+            <h3>МИЭИ до Великой Отечественной войны</h3>
+            <div class="paragraphs">
+            <p>В мае 1930 года из состава МПЭИ были выделены ряд факультетов, которые впоследствии стали самостоятельными вузами.</p>
+            <p>На базе МПЭИ произошло выделение трёх независимых вузов: Института промышленности и труда, Финансово-экономического института (ныне Финансовый университет) и Института потребительской кооперации. Сам МПЭИ был передан ВСНХ и преобразован в Московский инженерно-экономический институт (МИЭИ), а в 1932 г. получил имя Серго Орджоникидзе. Целью института стала подготовка инженеров-экономистов для всех отраслей народного хозяйства.</p>
+            <p>Реформа 1932 г. изменила подход к образованию: вместо функционального был введён отраслевой принцип. В МИЭИ были созданы машиностроительный, строительный и химический факультеты, каждый с двумя специальностями - планирование производства и техническое нормирование. Новый специалист должен был сочетать знания в управлении, финансах, технологии и организации труда. Также был организован факультет промышленного снабжения (прообраз современной логистики).</p>
+            <p>Институт вёл серьёзную научную работу, а в декабре 1940 г. провёл первую студенческую научную конференцию по вопросам экономики и планирования промышленности.</p>
+            </div>
+          </article>
+          <article id="history5" aria-label="МИЭИ в годы Великой Отечественной войны (боевые действия)">
+            <h3>МИЭИ в годы Великой Отечественной войны (боевые действия)</h3>
+            <div class="paragraphs">
+            <p>Великая Отечественная война стала особым и трагическим периодом в истории страны и нашего вуза. Уже в первые недели войны многие студенты и преподаватели МИЭИ были мобилизованы. 10 октября 1941 года состоялся массовый митинг, после которого около 50 сотрудников и студентов добровольно вступили в народное ополчение.</p>
+            <p>Добровольцы МИЭИ вошли в состав 7-й дивизии народного ополчения и 3-й Московской коммунистической дивизии. Части 3-й дивизии, включая разведку под командованием будущего профессора Е.Ф. Бусалова, обороняли Москву на Ленинградском шоссе. 7-я дивизия приняла тяжелый бой под Вязьмой. Впоследствии 3-я дивизия стала 130-й стрелковой, а её полк, где сражались миэишники, - 371-м гвардейским.</p>
+            <p>Среди добровольцев были многие деканы, заведующие кафедрами, преподаватели и студенты. В ноябре 1942 года ушел на фронт, и директор института А.Л. Банквицер. Он занимал различные командные должности на 1-м Белорусском фронте.</p>
+            <p>После войны на работу в вуз вернулись преподаватели и сотрудники, составившие костяк послевоенного коллектива вуза. Это - Г.А.Брянский, И.Г.Галкин, В.Ф.Гировский, В.Г.Давидович, Б.И.Ионас, А.П.Леошкин, Н.Н.Громов, Г.В.Лагунов, М.А.Лебедев, Н.А.Саломатин, П.А.Стёпин и др. Трое из них – Герои Советского Союза - М.Г.Гуреев, А.Д.Давыдов, П.И.Седельников.</p>
+            <p>За годы войны молодые люди истосковались по учебе и учились с удовольствием, с рвением. Многие студенты той поры впоследствии стали преподавателями, защитили кандидатские и докторские диссертации.</p>
+            <p>Война унесла жизни многих наших товарищей - преподавателей, сотрудников и студентов МИЭИ.</p>
+            <p>Вечная им память!</p>
+            </div>
+          </article>
+          <article id="history6" aria-label="МИЭИ в годы Великой Отечественной войны (наука)">
+            <h3>МИЭИ в годы Великой Отечественной войны (наука)</h3>
+            <div class="paragraphs">
+            <p>В годы войны МИЭИ решал задачи повышения квалификации для оборонных отраслей. В 1942 г. по просьбе Наркомата авиапрома были организованы трёхмесячные курсы для нормировщиков авиазаводов. Этот опыт привёл к открытию в 1943 г. специальности «инженер-экономист авиационной промышленности» с созданием профильных кафедр.</p>
+            <p>Также институт по приказу ВКВШ от 2 марта 1943 г. начал подготовку специалистов «Финансирование капитального строительства» для Промбанка, набрав 67 человек (в основном женщин) для работ по восстановлению народного хозяйства. В том же году была переориентирована военная подготовка студентов автотранспортного факультета по запросу Главного автомобильного управления Красной Армии.</p>
+            <p>В 1944 г. открылся Энергетический факультет, связанный с именем академика Г.М. Кржижановского, одного из авторов плана ГОЭЛРО.</p>
+            <p>Окончание войны МИЭИ встретил в успешном рабочем состоянии. После войны изменился состав студентов. В стены вуза пришли бывшие фронтовики, одетые в армейские гимнастёрки, с орденами и медалями, многие после ранений. У студентов той поры была огромная жажда знаний, несмотря на трудные условия жизни и учёбы.</p>
+            </div>
+          </article>
+          <article id="history7" aria-label="МИЭИ после войны. 1950–1970-е годы">
+            <h3>МИЭИ после войны. 1950–1970-е годы</h3>
+            <div class="paragraphs">
+            <p>17 апреля 1950 г. ректором МИЭИ была назначена О.В. Козлова, возглавлявшая вуз 35 лет. Имея большой производственный, научный и партийный опыт, она вывела институт в число ведущих в стране.</p>
+            <p>По её инициативе в 1958 г. была создана научно-исследовательская лаборатория экономики и организации производства, а в 1960 г. - мощный научно-вычислительный центр. Сотрудники института разрабатывали и внедряли первые комплексные автоматизированные системы управления (АСУ) на крупнейших предприятиях, таких как «Калибр», «Фрезер» и «Уралвагонзавод», закладывая основы цифровизации экономики.</p>
+            <p>В период реформ А.Н. Косыгина в 1966 г. в МИЭИ была открыта первая в СССР кафедра теории управления и начата подготовка менеджеров. Под руководством профессора И.Н. Кузнецова была создана первая учебная программа по управлению, а в 1969 г. издан первый советский учебник «Научные основы управления производством».</p>
+            <p>Институт стал пионером в использовании ЭВМ и АСУ в управлении производством и собственной деятельностью. В 1970 г. за вклад в науку и подготовку кадров МИЭИ был награждён орденом Трудового Красного Знамени.</p>
+            </div>
+          </article>
+          <article id="history8" aria-label="Московский институт управления (МИУ)">
+            <h3>Московский институт управления (МИУ)</h3>
+            <div class="paragraphs">
+            <p>С 1974 г. институт начал подготовку по новой специальности «Организация управления производством», что ознаменовало поворот в подготовке управленцев. Переход к отраслевому принципу обучения был вызван необходимостью дать руководителям не только экономические, но и специальные знания в области информатики, прикладной математики и работы с ЭВМ.</p>
+            <p>Возникли сомнения в возможности готовить управленцев из вчерашних школьников, что даже обсуждалось в газете «Правда» в 1977 г. В ответ МИУ установил тесные связи со школами Москвы, создав подготовительные курсы и «Школу управления производством» с лекциями по экономике, организации управления и занятиями на ЭВМ.</p>
+            <p>Институт укреплял связь с предприятиями, где предстояло работать выпускникам. В 1989 г. был создан филиал кафедры в Мосгорплане, где занятия вели сотрудники Моссовета. Появилась специализация повышенного уровня, позволявшая студентам адаптироваться к будущему месту работы. Активно внедрялись деловые игры, имитирующие производственные и кризисные ситуации; к первой половине 1980-х гг. центр деловых игр МИУ сотрудничал с более чем 200 организациями. В 1978 г. на тему использования ЭВМ в обучении был снят фильм «Баламут».</p>
+            <p>При кафедрах создавались методические кабинеты с имитационными стендами, макетами цехов и тренажерами. Особое внимание уделялось изучению иностранных языков в лингафонных кабинетах и международным программам.</p>
+            <p>Институт заботился о социализации студентов: общежития проектировались по квартирному типу, развивалась кружковая деятельность, работали строительные отряды. На территории кампуса проводились военные учения с мини-полигонами для изучения артиллерии. С 1985 г. в общежитиях появились персональные компьютеры «Электроника» БК 0010-01 для выполнения заданий. С 1974 г.</p>
+            </div>
+          </article>
+          <article id="history9" aria-label="Государственная академия управления (ГАУ)">
+            <h3>Государственная академия управления (ГАУ)</h3>
+            <div class="paragraphs">
+            <p>В связи с ростом авторитета и масштабов института, в 1991 году он был преобразован в Государственную академию управления (ГАУ) им. Серго Орджоникидзе. Несмотря на сложности после распада СССР, вузу удалось сохранить кадры и продолжить подготовку управленцев на высоком уровне.</p>
+            <p>Для адаптации к новой экономической реальности при Академии были созданы коммерческие структуры: студенческая фирма «Эконика» (ныне сеть обувных магазинов), малые предприятия «Интерофис», «Экономикс» и совместные предприятия «Новинтекс», «Саман», занимавшиеся консалтингом и разработкой обучающих программ. С декабря 1991 года началась подготовка биржевых брокеров и специалистов по прикладному менеджменту.</p>
+            <p>В 1990-е годы ГАУ первой в России открыла подготовку по маркетингу, социальному менеджменту и государственному управлению. В 1990 году была создана кафедра предпринимательства с участием академиков Д.С. Львова, А.М. Румянцева и члена-корреспондента РАН П.Г. Бунича.</p>
+            <p>С 1993 года по инициативе ректора А.Г. Поршнева началось расширение кампуса: строительство главного учебного корпуса и реконструкция лабораторного корпуса и спорткомплекса.</p>
+            <p>Научная деятельность оставалась активной: с 1994 по 1997 год было опубликовано 54 монографии и 40 учебников, включая отмеченный премией Правительства РФ учебник «Управление организацией» под редакцией Поршнева, Румянцевой и Саломатина. Учёные ГАУ участвовали в разработке мер по преодолению последствий дефолта 1998 года совместно с премьер-министром Е.М. Примаковым, а в 1999 году коллектив вуза был удостоен благодарности Президента РФ.</p>
+            </div>
+          </article>
+          <article id="history10" aria-label="Государственный университет управления (ГУУ)">
+            <h3>Государственный университет управления (ГУУ)</h3>
+            <div class="paragraphs">
+            <p>Признанный авторитет, традиции и масштабы деятельности Государственной академии управления (ГАУ) им. Серго Орджоникидзе привели к повышению её статуса. Приказом Министерства образования РФ от 9 июля 1998 г. академия была преобразована в Государственный университет управления (ГУУ).</p>
+            <p>К своему 85-летию в 2004 году ГУУ, по словам ректора, члена-корреспондента РАН А.Г. Поршнева, стал крупнейшим вузом России, специализирующимся на подготовке управленцев. Университет был отмечен благодарностью Президента РФ, награжден Орденом Петра Великого и вошел в топ-10 лучших вузов страны.</p>
+            <p>ГУУ являлся методологическим центром управленческого образования. Его Учебно-методическое объединение объединяло более 400 вузов. Университет издал фундаментальные работы, ставшие базовыми для всех российских вузов: «Экономика развития» Д.С. Львова, «Теория организации» Б.З. Мильнера, «Финансы фирмы» под ред. А.М. Ковалевой и другие. За создание учебника «Система муниципального управления» под редакцией В.Б. Зотова коллективу авторов была присуждена премия Правительства РФ.</p>
+            <p>Был заключен уникальный договор с РАН, что привело к созданию Института национальной и мировой экономики под руководством академика Д.С. Львова. Университет установил прочные связи с государственными органами и крупнейшими компаниями, такими как «Газпром» и «Сбербанк».</p>
+            <p>ГУУ активно развивал международное сотрудничество, являясь членом престижных ассоциаций: Европейского фонда развития менеджмента (EFMD), Международной ассоциации университетов (IAU) и других, и реализуя программы двойных дипломов. На текущий момент ГУУ активно сотрудничает с 35 университетами-партнерами, из 19 Стран (Германии, Франции, Испании, Италии, Польши, Нидерландов, Португалии, Словении, Финляндии, Китая, Тайваня, Японии, Кореи).</p>
+            <p>Научная деятельность фокусируется на стратегических направлениях: цифровые технологии, искусственный интеллект, Big Data, FinTech. В университете действует кафедра ЮНЕСКО и проводится ряд известных научных форумов. Ежегодно в ГУУ проводятся «Неделя науки», конференции «Актуальные проблемы управления», «Львовские чтения», международный научный форум «Шаг в будущее», а также различные конкурсы, олимпиады и выставки.</p>
+            </div>
+          </article>
+          <article id="history11" aria-label="Центр учебно-воспитательных программ (ЦУВП)">
+            <div class="paragraphs">
+            <p>Воспитательной работе способствует Центр учебно-воспитательных программ (ЦУВП), организующий множество студенческих мероприятий, клубов и творческих объединений.</p>
+            <p>В ЦУВП работают:</p>
+            <p class="clubs">
+              <span>• Творческий коллектив «СтуДос»;</span>
+              <span>• Лига КВН ГУУ;</span>
+              <span>• Музыкальный клуб «Инструментал»;</span>
+              <span>• Фотоклуб «Объектив»;</span>
+              <span>• Студенческий театр;</span>
+              <span>• Творческое объединение «Изостудия»;</span>
+              <span>• Московский ансамбль армянского народного танца «Nur Dance»;</span>
+              <span>• Танцевальная студия «Los Angeles Style»;</span>
+              <span>• Клуб Интернациональной Дружбы;</span>
+              <span>• Социальный студенческий отряд «ЛУЧик»;</span>
+              <span>• ЭкоКлуб ГУУ им. В.И.Вернадского;</span>
+              <span>• Клуб Дебатов;</span>
+              <span>• Кейс-клуб GARNET;</span>
+              <span>• Клуб «Русская и мировая культура»;</span>
+              <span>• Школа этикета;</span>
+              <span>• Клуб «Карьерист»;</span>
+              <span>• Студенческий парламентский клу;</span>
+              <span>• Историко-патриотическое движение «Звезда»</span>
+            </p>
+            <p>Материальная база ГУУ включает пять учебных корпусов, спортивный комплекс, бассейн, общежития и современную инфраструктуру в ЮВАО Москвы, обеспечивая все условия для подготовки высококлассных специалистов.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="contacts" id="contacts">
+    <div class="wrap pair">
+      <div class="visit-text">
+        <h2>Наши контакты</h2>
+        <address>
+            <p>Телефон: <a href="tel:+74953778914">+7 (495) 377-89-14</a></p>
+            <p>Почта: <a href="mailto:inf@guu.ru">inf@guu.ru</a></p>
+            <p>Адрес: <a href="https://yandex.ru/maps/?text=%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2099" target="_blank" rel="noopener">109542, Москва, Рязанский проспект, 99.</a></p>
+        </address>
+        <div class="links">
+          <a class="circle" href="https://t.me/museumGUU2024" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram музея"><svg class="icon telegram" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 3 18 20c-.1.7-.7 1-1.3.6L11 16.4l-3.1 2.9-.8-5.4L2 12.4c-1-.4-.9-.9 0-1.3L20.4 2.7c.7-.3 1.3-.1 1.1.3Z"/><path d="m7 14 10-7-7.5 8 1.5 1.4"/></svg></a>
+          <a class="circle" href="mailto:inf@guu.ru" title="E-mail" aria-label="Написать письмо"><svg class="icon mail" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+          <a class="circle" href="tel:+74953778914" title="Телефон" aria-label="Позвонить"><svg class="icon phone" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 4 4-2 4 6-3 3c1 2 3 4 5 5l3-3 6 4-2 4C10 22 2 14 3 4Z"/></svg></a>
+        </div>
+      </div>
+      <img class="campus" src="static/image/glav.png" alt="Панорама кампуса Государственного университета управления" loading="lazy" width="1602" height="841">
+    </div>
+    <div class="foot">
+      <div class="wrap foot-row">
+        <a href="#home" class="brand" aria-label="Музей ГУУ, на главную"><img class="guu-logo" src="static/image/guu-logo.png" alt="Государственный университет управления. Основан в 1919 году" width="296" height="148"></a>
+        <a class="circle" href="#home" aria-label="Наверх"><svg class="icon top" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 15 7-7 7 7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog class="finder" aria-labelledby="search-label">
+    <form method="dialog" class="modal-head">
+      <h2 id="search-label">Поиск по музею</h2>
+      <button type="submit" class="iconbtn" aria-label="Закрыть поиск"><svg class="icon close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </form>
+    <label class="input-wrap"><svg class="icon search" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="museum-search" type="search" placeholder="Экспонат, имя или год" aria-label="Что найти" autocomplete="off" autofocus></label>
+    <p class="search-count" role="status"></p>
+    <ul class="results"></ul>
+  </dialog>
+  <dialog class="viewer" aria-label="Просмотр фотографий">
+    <div class="viewer-top"><span class="viewer-count"></span>
+      <button type="button" class="iconbtn zoom-trigger" aria-pressed="false" aria-label="Увеличить фото"><svg class="icon zoom" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7M10 6.5v7"/></svg><svg class="icon unzoom" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7"/></svg></button>
+      <button class="iconbtn close-viewer" type="button" aria-label="Закрыть фото" autofocus><svg class="icon close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="viewer-gallery">
+      <button type="button" class="circle prev" aria-label="Предыдущее фото"><svg class="icon left" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="zoom-pane"><img alt=""></div>
+      <button type="button" class="circle next" aria-label="Следующее фото"><svg class="icon right" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+    <p aria-live="polite" class="viewer-cap"></p>
+  </dialog>
+</body>
+</html>
